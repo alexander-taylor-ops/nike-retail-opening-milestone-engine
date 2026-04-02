@@ -1,0 +1,8 @@
+task_id,department,task_name,days_from_launch,dependency_id,planned_budget,actual_spend
+T-01,Legal,Lease & Trademark Sign-off,-120,None,5000,4800
+T-02,Finance,PO Generation for Fit-out,-90,T-01,150000,165000
+T-03,Supply Chain,Seasonal Product Forecast,-60,T-02,25000,22000
+T-04,Sports Marketing,Local Athlete/Creator Outreach,-45,T-01,15000,18000
+T-05,Brand Planning,Media & Agency Briefing,-30,T-04,40000,40000
+T-06,Operations,Staffing & POS Training,-14,T-02,12000,11500
+T-07,Events,Grand Opening Grassroots Activation,0,T-05,25000,0

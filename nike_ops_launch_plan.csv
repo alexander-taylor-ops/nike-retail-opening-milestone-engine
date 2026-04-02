@@ -1,0 +1,8 @@
+task_id,department,task_name,days_from_launch,dependency_id,deadline,days_until_deadline,ops_status
+T-01,Legal,Lease & Trademark Sign-off,-120,,2026-04-17,14,⚠️ CRITICAL PATH
+T-02,Finance,PO Generation for Fit-out,-90,T-01,2026-05-17,44,✅ ON TRACK
+T-03,Supply Chain,Seasonal Product Forecast,-60,T-02,2026-06-16,74,✅ ON TRACK
+T-04,Sports Marketing,Local Athlete/Creator Outreach,-45,T-01,2026-07-01,89,✅ ON TRACK
+T-05,Brand Planning,Media & Agency Briefing,-30,T-04,2026-07-16,104,✅ ON TRACK
+T-06,Operations,Staffing & POS Training,-14,T-02,2026-08-01,120,✅ ON TRACK
+T-07,Events,Grand Opening Grassroots Activation,0,T-05,2026-08-15,134,✅ ON TRACK
